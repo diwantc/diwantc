@@ -16,38 +16,64 @@ sources:
     publisher: "هيئة الاتصالات والفضاء والتقنية (CST)، السعودية"
     url: "https://www.cst.gov.sa/ar/knowledge-center/user-awareness/catch-the-phish-1"
     lang: ar
-    accessed: 2026-11-07
-    supports: "Banner and slides on this page (site updated 11/07/2026): official Saudi government websites end with .gov.sa; secure Saudi websites use HTTPS for encryption; the phisher tries to make a site look trustworthy with https; even if a link contains https, check its source and sender. The footer links my.gov.sa as the national platform"
+    accessed: 2026-12-24
+    supports: "Banner and slides on this page (site updated 12/24/2026): official Saudi government websites end with .gov.sa (stated for all of them, but see absher.sa below); secure Saudi websites use HTTPS for encryption; the phisher tries to make a site look trustworthy with https; even if a link contains https, check its source and sender. The footer links my.gov.sa as the national platform"
   - title: "Shopping and paying safely online"
     publisher: "المركز الوطني للأمن السيبراني (NCSC)، المملكة المتحدة"
     url: "https://www.ncsc.gov.uk/guidance/shopping-online-securely"
     lang: en
-    accessed: 2026-11-07
-    supports: "Scammers use deceptive website names that are easily mistaken for the genuine one; type the official website address into the address bar yourself; if unsure about a link you receive, don't click it"
+    accessed: 2026-12-24
+    supports: "Find the website yourself rather than relying on a link you have been sent: type the official address into the browser's address bar; fake sites may look genuine; if something doesn't feel right, don't click the link"
   - title: "Phishing scams"
     publisher: "Scamwatch، المركز الوطني لمكافحة الاحتيال، أستراليا"
     url: "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "A website address slightly different from the usual one is a warning sign; don't click links in texts or emails; use the organisation's official app or contact details you find yourself"
   - title: "تصفح الويب باستخدام سفاري على iPhone"
     publisher: "Apple"
     url: "https://support.apple.com/ar-sa/guide/iphone/iph1fbef4daa/ios"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "iPhone User Guide (iOS 27): touch and hold a link in Safari to preview it without opening the page; tapping the preview or Open opens it; tapping outside the preview closes it"
   - title: "What is a URL?"
     publisher: "MDN Web Docs (Mozilla)"
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
     lang: en
-    accessed: 2026-11-07
-    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /"
-lastVerified: 2026-11-07
+    accessed: 2026-12-24
+    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these"
+  - title: "أبشر"
+    publisher: "وزارة الداخلية، السعودية"
+    url: "https://www.absher.sa/portal/landing.html"
+    lang: ar
+    accessed: 2026-12-24
+    supports: "Absher presents itself as the electronic platform for the services of the Ministry of Interior; its address ends with absher.sa, not .gov.sa"
+  - title: "ما هو الخطأ الإملائي؟"
+    publisher: "Microsoft"
+    url: "https://support.microsoft.com/ar-sa/edge/security/what-is-typosquatting"
+    lang: ar
+    accessed: 2026-12-24
+    supports: "Fake sites use names close to the real ones: a changed letter, or an added word or punctuation; never click a link you weren't expecting"
+  - title: "How to spot fake FTC websites and FTC impersonators"
+    publisher: "لجنة التجارة الفيدرالية (FTC)، الولايات المتحدة"
+    url: "https://consumer.ftc.gov/consumer-alerts/2026/11/how-spot-fake-ftc-websites-and-ftc-impersonators"
+    lang: en
+    accessed: 2026-12-24
+    supports: "Fake sites copy an official site under another ending, such as .com or .org instead of .gov"
+  - title: "التحقُّق من أمان الاتصال بموقع إلكتروني"
+    publisher: "Google"
+    url: "https://support.google.com/chrome/answer/95617?hl=ar"
+    lang: ar
+    accessed: 2026-12-24
+    supports: "On a secure (HTTPS) connection the information you send or get through the site is private; without it, someone may be able to view it; even then, check the site name"
+lastVerified: 2026-12-24
+platforms: [ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
+  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms set to ios"
 ---
 
 ## لماذا يهمك هذا؟
@@ -56,13 +82,13 @@ review:
 
 ## الفكرة
 
-الرابط (Link) عنوان صفحة على الإنترنت. وأهم جزء فيه هو اسم الموقع (Domain)، وهو ما يأتي بعد `https://` حتى أول علامة `/`. ففي الرابط `https://www.cst.gov.sa/ar/knowledge-center` اسم الموقع هو `www.cst.gov.sa`.
+الرابط (Link) عنوان صفحة على الإنترنت. وأهم جزء فيه هو اسم الموقع (Domain)، وهو ما يأتي بعد `https://` حتى أول علامة `/` أو `?` أو `#`، أو حتى نهاية الرابط إن لم تجد أياً منها. ففي الرابط `https://www.cst.gov.sa/ar/knowledge-center` اسم الموقع هو `www.cst.gov.sa`.
 
 يصنع المحتال موقعاً اسمه قريب من الاسم الحقيقي: يغيّر حرفاً، أو يضيف كلمة، أو يغيّر نهاية الاسم. لذلك:
 
 1. **اقرأ اسم الموقع حرفاً حرفاً،** وخاصة نهايته.
-2. **أسماء المواقع الحكومية السعودية الرسمية تنتهي بـ `.gov.sa`.** فإذا قالت رسالة إنها من جهة حكومية سعودية، واسم الموقع في رابطها لا ينتهي بـ `.gov.sa`، فلا تفتحه.
-3. **`https` لا يثبت أن الموقع حقيقي.** قد يبدأ الرابط بـ `https`، وهذا يعني أن الاتصال بالموقع مشفّر، أي محمي من التنصت. لكنه لا يعني أن صاحب الموقع أمين: المواقع الحكومية تستخدمه، والمحتال يستخدمه أيضاً ليوهمك أن موقعه موثوق.
+2. **أسماء المواقع الحكومية السعودية تنتهي عادةً بـ `.gov.sa`.** لكن لبعض المنصات الحكومية أسماء أخرى، مثل منصة أبشر: `absher.sa`. فإذا وصلتك رسالة تقول إنها من جهة حكومية، واسم الموقع في رابطها لا ينتهي بـ `.gov.sa`، فلا تفتحه من الرسالة، بل افتح التطبيق الرسمي للجهة أو اكتب اسم موقعها بنفسك.
+3. **`https` لا يثبت أن الموقع حقيقي.** قد يبدأ الرابط بـ `https`، وهذا يعني أن الاتصال بالموقع مشفّر، فلا يطّلع الآخرون على ما ترسله إليه وما يصلك منه. لكنه لا يعني أن صاحب الموقع أمين: المواقع الحكومية تستخدمه، والمحتال يستخدمه أيضاً ليوهمك أن موقعه موثوق.
 4. **الأسلم ألا تفتح رابطاً وصلك في رسالة لم تتوقعها.** اكتب اسم الموقع بنفسك في المتصفح، أو افتح التطبيق الرسمي للجهة.
 
 وكيف تعرف أن الرسالة نفسها احتيال؟ راجع درس «كيف تكتشف رسائل الاحتيال».
@@ -77,6 +103,8 @@ review:
    اسم الموقع `my.gov.sa.example.com`. يبدأ بـ `my.gov.sa`، لكنه ينتهي بـ `.example.com`، فليس موقعاً حكومياً.
 3. `https://example.com/my.gov.sa`
    اسم الموقع `example.com`. أما `my.gov.sa` فجاءت بعد أول `/`، فليست جزءاً من اسم الموقع.
+4. `https://example.com?my.gov.sa`
+   اسم الموقع `example.com` أيضاً، لأنه ينتهي عند علامة `?`. ومثلها علامة `#`.
 
 الأسماء التي فيها `example` كتبناها مثالاً فقط.
 
@@ -85,7 +113,7 @@ review:
 هذه الطريقة للروابط داخل صفحات سفاري.
 
 1. ضع إصبعك على الرابط، وأبقِه عليه لحظة دون أن ترفعه (لمس مطوّل).
-2. تظهر معاينة للرابط دون أن تُفتح الصفحة، ومعها زر «فتح». لا تضغط على المعاينة ولا على «فتح»، فكلاهما يفتح الصفحة.
+2. تظهر معاينة للرابط دون أن تُفتح الصفحة، ومعها خيار «فتح». لا تضغط على المعاينة ولا على «فتح»، فكلاهما يفتح الصفحة.
 3. لا تحكم على الموقع من شكله في المعاينة، فالموقع المزيف يشبه الحقيقي.
 4. لتغلق المعاينة وتبقى في صفحتك، المس الشاشة بعيداً عنها.
 
@@ -93,7 +121,7 @@ review:
 
 ## جرّب بنفسك
 
-افتح رسالة قديمة فيها رابط، دون أن تضغط عليه. اقرأ اسم الموقع فيه، من بعد `https://` حتى أول `/`: هل ينتهي بما تتوقعه من الجهة التي أرسلته؟
+افتح رسالة قديمة فيها رابط، دون أن تضغط عليه. اقرأ اسم الموقع فيه، من بعد `https://` حتى أول `/` أو `?` أو `#`: هل ينتهي بما تتوقعه من الجهة التي أرسلته؟
 
 ## اختبر نفسك
 
@@ -130,6 +158,6 @@ review:
 
 ## الخلاصة
 
-- اقرأ اسم الموقع في الرابط، من بعد `https://` حتى أول `/`، حرفاً حرفاً وخاصة نهايته.
-- أسماء المواقع الحكومية السعودية تنتهي بـ `.gov.sa`، و`https` وحده لا يثبت أن الموقع حقيقي.
+- اقرأ اسم الموقع في الرابط، من بعد `https://` حتى أول `/` أو `?` أو `#`، حرفاً حرفاً وخاصة نهايته.
+- أسماء المواقع الحكومية السعودية تنتهي عادةً بـ `.gov.sa`، ولبعض المنصات أسماء أخرى مثل `absher.sa`. و`https` وحده لا يثبت أن الموقع حقيقي.
 - الأسلم: لا تفتح رابطاً من رسالة لم تتوقعها، بل اكتب اسم الموقع بنفسك أو افتح التطبيق الرسمي.

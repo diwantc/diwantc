@@ -16,53 +16,79 @@ sources:
     publisher: "Commission des communications, de l'espace et de la technologie (CST), Arabie saoudite"
     url: "https://www.cst.gov.sa/en/knowledge-center/user-awareness/catch-the-phish-1"
     lang: en
-    accessed: 2026-11-07
-    supports: "Banner and slides on this page (site updated 11/07/2026): official Saudi government websites end with .gov.sa; secure Saudi websites use HTTPS for encryption; the phisher tries to make a site look trustworthy with https; even if a link contains https, check its source and sender. The footer links my.gov.sa as the national platform"
+    accessed: 2026-12-24
+    supports: "Banner and slides on this page (site updated 12/24/2026): official Saudi government websites end with .gov.sa (stated for all of them, but see absher.sa below); secure Saudi websites use HTTPS for encryption; the phisher tries to make a site look trustworthy with https; even if a link contains https, check its source and sender. The footer links my.gov.sa as the national platform"
   - title: "Shopping and paying safely online"
     publisher: "National Cyber Security Centre (NCSC), Royaume-Uni"
     url: "https://www.ncsc.gov.uk/guidance/shopping-online-securely"
     lang: en
-    accessed: 2026-11-07
-    supports: "Scammers use deceptive website names that are easily mistaken for the genuine one; type the official website address into the address bar yourself; if unsure about a link you receive, don't click it"
+    accessed: 2026-12-24
+    supports: "Find the website yourself rather than relying on a link you have been sent: type the official address into the browser's address bar; fake sites may look genuine; if something doesn't feel right, don't click the link"
   - title: "Phishing scams"
     publisher: "Scamwatch, National Anti-Scam Centre, Australie"
     url: "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "A website address slightly different from the usual one is a warning sign; don't click links in texts or emails; use the organisation's official app or contact details you find yourself"
   - title: "Surfer sur le Web à l’aide de Safari sur l’iPhone"
     publisher: "Apple"
     url: "https://support.apple.com/fr-fr/guide/iphone/iph1fbef4daa/ios"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "iPhone User Guide (iOS 27): touch and hold a link in Safari to preview it without opening the page; tapping the preview or Open opens it; tapping outside the preview closes it"
   - title: "Qu'est-ce qu'une URL ?"
     publisher: "MDN Web Docs (Mozilla)"
     url: "https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
     lang: fr
-    accessed: 2026-11-07
-    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /"
-lastVerified: 2026-11-07
+    accessed: 2026-12-24
+    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these"
+  - title: "أبشر"
+    publisher: "Ministère de l'Intérieur, Arabie saoudite"
+    url: "https://www.absher.sa/portal/landing.html"
+    lang: ar
+    accessed: 2026-12-24
+    supports: "Absher presents itself as the electronic platform for the services of the Ministry of Interior; its address ends with absher.sa, not .gov.sa"
+  - title: "Qu’est-ce que le typosquattage ?"
+    publisher: "Microsoft"
+    url: "https://support.microsoft.com/fr-fr/edge/security/what-is-typosquatting"
+    lang: fr
+    accessed: 2026-12-24
+    supports: "Fake sites use names close to the real ones: a changed letter, or an added word or punctuation; never click a link you weren't expecting"
+  - title: "How to spot fake FTC websites and FTC impersonators"
+    publisher: "Federal Trade Commission (FTC), États-Unis"
+    url: "https://consumer.ftc.gov/consumer-alerts/2026/11/how-spot-fake-ftc-websites-and-ftc-impersonators"
+    lang: en
+    accessed: 2026-12-24
+    supports: "Fake sites copy an official site under another ending, such as .com or .org instead of .gov"
+  - title: "Vérifier que la connexion d'un site est sécurisée"
+    publisher: "Google"
+    url: "https://support.google.com/chrome/answer/95617?hl=fr"
+    lang: fr
+    accessed: 2026-12-24
+    supports: "On a secure (HTTPS) connection the information you send or get through the site is private; without it, someone may be able to view it; even then, check the site name"
+lastVerified: 2026-12-24
+platforms: [ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
+  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms set to ios"
 ---
 
 ## Pourquoi c'est important ?
 
-Vous recevez un lien dans un message, vous appuyez dessus, et il ouvre un site qui ressemble à celui de votre banque ou d'un service public. Mais c'est un faux site, créé par un escroc pour prendre votre mot de passe ou les données de votre carte. Dans cette leçon, vous apprenez à vérifier un lien avant de l'ouvrir.
+Vous recevez un lien dans un message, vous appuyez dessus, et il ouvre un site qui ressemble à celui de votre banque ou d'un organisme gouvernemental. Mais c'est un faux site, créé par un escroc pour prendre votre mot de passe ou les données de votre carte. Dans cette leçon, vous apprenez à vérifier un lien avant de l'ouvrir.
 
 ## L'idée
 
-Un lien est l'adresse d'une page sur internet. Sa partie la plus importante est le nom du site (domaine) : ce qui vient après `https://` jusqu'au premier `/`. Dans le lien `https://www.cst.gov.sa/ar/knowledge-center`, le nom du site est `www.cst.gov.sa`.
+Un lien est l'adresse d'une page sur internet. Sa partie la plus importante est le nom du site (domaine) : ce qui vient après `https://` jusqu'au premier `/`, `?` ou `#`, ou jusqu'à la fin du lien s'il n'en contient aucun. Dans le lien `https://www.cst.gov.sa/ar/knowledge-center`, le nom du site est `www.cst.gov.sa`.
 
 L'escroc crée un site dont le nom ressemble au vrai : il change une lettre, ajoute un mot ou change la fin du nom. Donc :
 
 1. **Lisez le nom du site lettre par lettre,** surtout la fin.
-2. **Les noms des sites officiels du gouvernement saoudien se terminent par `.gov.sa`.** Si un message dit venir d'un organisme public saoudien et que le nom du site dans son lien ne se termine pas par `.gov.sa`, ne l'ouvrez pas.
-3. **`https` ne prouve pas que le site est vrai.** Un lien peut commencer par `https` : cela veut dire que la connexion au site est chiffrée, c'est-à-dire protégée contre l'espionnage. Mais cela ne veut pas dire que le propriétaire du site est honnête : les sites publics l'utilisent, et les escrocs aussi, pour faire croire que leur site est fiable.
+2. **Les noms des sites gouvernementaux saoudiens se terminent en général par `.gov.sa`.** Mais certaines plateformes gouvernementales ont un autre nom, comme la plateforme Absher : `absher.sa`. Si un message dit venir d'un organisme gouvernemental et que le nom du site dans son lien ne se termine pas par `.gov.sa`, ne l'ouvrez pas depuis le message : ouvrez l'application officielle de l'organisme ou tapez vous-même le nom de son site.
+3. **`https` ne prouve pas que le site est vrai.** Un lien peut commencer par `https`. Cela veut dire que la connexion au site est chiffrée : les autres ne peuvent pas voir ce que vous envoyez au site ni ce que vous en recevez. Mais cela ne veut pas dire que le propriétaire du site est honnête : les sites gouvernementaux l'utilisent, et les escrocs aussi, pour faire croire que leur site est fiable.
 4. **Le plus sûr est de ne pas ouvrir un lien reçu dans un message inattendu.** Tapez vous-même le nom du site dans le navigateur, ou ouvrez l'application officielle de l'organisme.
 
 Comment savoir si le message lui-même est une arnaque ? Consultez la leçon « Repérer les messages frauduleux ».
@@ -72,11 +98,13 @@ Comment savoir si le message lui-même est une arnaque ? Consultez la leçon �
 ### Lire le nom du site dans un lien
 
 1. `https://my.gov.sa`
-   Le nom du site est `my.gov.sa`. Il se termine par `.gov.sa` : c'est un site public.
+   Le nom du site est `my.gov.sa`. Il se termine par `.gov.sa` : c'est un site gouvernemental.
 2. `https://my.gov.sa.example.com`
-   Le nom du site est `my.gov.sa.example.com`. Il commence par `my.gov.sa` mais se termine par `.example.com` : ce n'est pas un site public.
+   Le nom du site est `my.gov.sa.example.com`. Il commence par `my.gov.sa` mais se termine par `.example.com` : ce n'est pas un site gouvernemental.
 3. `https://example.com/my.gov.sa`
    Le nom du site est `example.com`. Ici, `my.gov.sa` vient après le premier `/` : cela ne fait pas partie du nom du site.
+4. `https://example.com?my.gov.sa`
+   Le nom du site est encore `example.com`, car il s'arrête au `?`. C'est pareil avec `#`.
 
 Les noms qui contiennent `example` sont seulement des exemples.
 
@@ -85,7 +113,7 @@ Les noms qui contiennent `example` sont seulement des exemples.
 Cette méthode fonctionne pour les liens dans les pages de Safari.
 
 1. Posez le doigt sur le lien et maintenez-le un instant sans le lever (appui prolongé).
-2. Un aperçu du lien apparaît sans que la page s'ouvre, avec un bouton Ouvrir. N'appuyez ni sur l'aperçu ni sur Ouvrir : les deux ouvrent la page.
+2. Un aperçu du lien apparaît sans que la page s'ouvre, avec une option Ouvrir. N'appuyez ni sur l'aperçu ni sur Ouvrir : les deux ouvrent la page.
 3. Ne jugez pas le site à son apparence dans l'aperçu : un faux site ressemble au vrai.
 4. Pour fermer l'aperçu et rester sur votre page, touchez l'écran en dehors de l'aperçu.
 
@@ -93,11 +121,11 @@ Si votre téléphone est un Android, ou si vous ne savez pas comment voir un lie
 
 ## À vous de jouer
 
-Ouvrez un ancien message qui contient un lien, sans appuyer sur le lien. Lisez le nom du site, de ce qui suit `https://` jusqu'au premier `/` : se termine-t-il comme vous l'attendez pour l'organisme qui l'a envoyé ?
+Ouvrez un ancien message qui contient un lien, sans appuyer sur le lien. Lisez le nom du site, de ce qui suit `https://` jusqu'au premier `/`, `?` ou `#` : se termine-t-il comme vous l'attendez pour l'organisme qui l'a envoyé ?
 
 ## Testez-vous
 
-**1. Un message dit venir d'un organisme public saoudien. Lequel de ces liens peut être son site ?**
+**1. Un message dit venir d'un organisme gouvernemental saoudien. Lequel de ces liens peut être son site ?**
 
 - a. `https://my.gov.sa.example.com`
 - b. `https://my.gov.sa`
@@ -130,6 +158,6 @@ Ne pas ouvrir le lien : il peut mener à un faux site qui ressemble à celui de
 
 ## À retenir
 
-- Lisez le nom du site dans un lien, de ce qui suit `https://` jusqu'au premier `/`, lettre par lettre et surtout la fin.
-- Les noms des sites publics saoudiens se terminent par `.gov.sa`, et `https` seul ne prouve pas qu'un site est vrai.
+- Lisez le nom du site dans un lien, de ce qui suit `https://` jusqu'au premier `/`, `?` ou `#`, lettre par lettre et surtout la fin.
+- Les noms des sites gouvernementaux saoudiens se terminent en général par `.gov.sa`, et certaines plateformes ont un autre nom, comme `absher.sa`. `https` seul ne prouve pas qu'un site est vrai.
 - Le plus sûr : ne pas ouvrir un lien reçu dans un message inattendu. Tapez vous-même le nom du site ou ouvrez l'application officielle.
