@@ -41,7 +41,7 @@ sources:
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
     lang: en
     accessed: 2026-12-24
-    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these"
+    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these. A user name ending with @ can come before the domain, so @ in the name is a warning (that browsers also stop at a backslash was checked with the URL parser)"
   - title: "أبشر"
     publisher: "وزارة الداخلية، السعودية"
     url: "https://www.absher.sa/portal/landing.html"
@@ -67,13 +67,13 @@ sources:
     accessed: 2026-12-24
     supports: "On a secure (HTTPS) connection the information you send or get through the site is private; without it, someone may be able to view it; even then, check the site name"
 lastVerified: 2026-12-24
-platforms: [ios]
+platforms: [android, ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
-  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms set to ios"
+  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms field added"
 ---
 
 ## لماذا يهمك هذا؟
@@ -86,8 +86,8 @@ review:
 
 يصنع المحتال موقعاً اسمه قريب من الاسم الحقيقي: يغيّر حرفاً، أو يضيف كلمة، أو يغيّر نهاية الاسم. لذلك:
 
-1. **اقرأ اسم الموقع حرفاً حرفاً،** وخاصة نهايته.
-2. **أسماء المواقع الحكومية السعودية تنتهي عادةً بـ `.gov.sa`.** لكن لبعض المنصات الحكومية أسماء أخرى، مثل منصة أبشر: `absher.sa`. فإذا وصلتك رسالة تقول إنها من جهة حكومية، واسم الموقع في رابطها لا ينتهي بـ `.gov.sa`، فلا تفتحه من الرسالة، بل افتح التطبيق الرسمي للجهة أو اكتب اسم موقعها بنفسك.
+1. **اقرأ اسم الموقع حرفاً حرفاً،** وخاصة نهايته. وإذا رأيت فيه علامة غريبة مثل `@` أو `\`، فلا تفتح الرابط.
+2. **أسماء المواقع الحكومية السعودية تنتهي عادةً بـ `.gov.sa`.** لكن لبعض المنصات الحكومية أسماء أخرى، مثل منصة أبشر: `absher.sa`. فإذا وصلتك رسالة تقول إنها من جهة حكومية سعودية، واسم الموقع في رابطها لا ينتهي بـ `.gov.sa`، فلا تفتحه من الرسالة، بل افتح التطبيق الرسمي للجهة أو اكتب اسم موقعها بنفسك.
 3. **`https` لا يثبت أن الموقع حقيقي.** قد يبدأ الرابط بـ `https`، وهذا يعني أن الاتصال بالموقع مشفّر، فلا يطّلع الآخرون على ما ترسله إليه وما يصلك منه. لكنه لا يعني أن صاحب الموقع أمين: المواقع الحكومية تستخدمه، والمحتال يستخدمه أيضاً ليوهمك أن موقعه موثوق.
 4. **الأسلم ألا تفتح رابطاً وصلك في رسالة لم تتوقعها.** اكتب اسم الموقع بنفسك في المتصفح، أو افتح التطبيق الرسمي للجهة.
 

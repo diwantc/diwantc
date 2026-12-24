@@ -41,7 +41,7 @@ sources:
     url: "https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
     lang: fr
     accessed: 2026-12-24
-    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these"
+    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these. A user name ending with @ can come before the domain (English version of this page only), so @ in the name is a warning (that browsers also stop at a backslash was checked with the URL parser)"
   - title: "أبشر"
     publisher: "Ministère de l'Intérieur, Arabie saoudite"
     url: "https://www.absher.sa/portal/landing.html"
@@ -67,13 +67,13 @@ sources:
     accessed: 2026-12-24
     supports: "On a secure (HTTPS) connection the information you send or get through the site is private; without it, someone may be able to view it; even then, check the site name"
 lastVerified: 2026-12-24
-platforms: [ios]
+platforms: [android, ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
-  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms set to ios"
+  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms field added"
 ---
 
 ## Pourquoi c'est important ?
@@ -86,8 +86,8 @@ Un lien est l'adresse d'une page sur internet. Sa partie la plus importante est 
 
 L'escroc crée un site dont le nom ressemble au vrai : il change une lettre, ajoute un mot ou change la fin du nom. Donc :
 
-1. **Lisez le nom du site lettre par lettre,** surtout la fin.
-2. **Les noms des sites gouvernementaux saoudiens se terminent en général par `.gov.sa`.** Mais certaines plateformes gouvernementales ont un autre nom, comme la plateforme Absher : `absher.sa`. Si un message dit venir d'un organisme gouvernemental et que le nom du site dans son lien ne se termine pas par `.gov.sa`, ne l'ouvrez pas depuis le message : ouvrez l'application officielle de l'organisme ou tapez vous-même le nom de son site.
+1. **Lisez le nom du site lettre par lettre,** surtout la fin. Si vous y voyez un signe inhabituel, comme `@` ou `\`, n'ouvrez pas le lien.
+2. **Les noms des sites gouvernementaux saoudiens se terminent en général par `.gov.sa`.** Mais certaines plateformes gouvernementales ont un autre nom, comme la plateforme Absher : `absher.sa`. Si un message dit venir d'un organisme gouvernemental saoudien et que le nom du site dans son lien ne se termine pas par `.gov.sa`, ne l'ouvrez pas depuis le message : ouvrez l'application officielle de l'organisme ou tapez vous-même le nom de son site.
 3. **`https` ne prouve pas que le site est vrai.** Un lien peut commencer par `https`. Cela veut dire que la connexion au site est chiffrée : les autres ne peuvent pas voir ce que vous envoyez au site ni ce que vous en recevez. Mais cela ne veut pas dire que le propriétaire du site est honnête : les sites gouvernementaux l'utilisent, et les escrocs aussi, pour faire croire que leur site est fiable.
 4. **Le plus sûr est de ne pas ouvrir un lien reçu dans un message inattendu.** Tapez vous-même le nom du site dans le navigateur, ou ouvrez l'application officielle de l'organisme.
 

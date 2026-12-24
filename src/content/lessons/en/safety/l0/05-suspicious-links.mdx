@@ -41,7 +41,7 @@ sources:
     url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
     lang: en
     accessed: 2026-12-24
-    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these"
+    supports: "Parts of a URL: the scheme (https), then after :// the domain name of the server, then the path that starts with /, the parameters that start with ? and the anchor that starts with #; so the site name stops at the first of these. A user name ending with @ can come before the domain, so @ in the name is a warning (that browsers also stop at a backslash was checked with the URL parser)"
   - title: "أبشر"
     publisher: "Ministry of Interior, Saudi Arabia"
     url: "https://www.absher.sa/portal/landing.html"
@@ -67,13 +67,13 @@ sources:
     accessed: 2026-12-24
     supports: "On a secure (HTTPS) connection the information you send or get through the site is private; without it, someone may be able to view it; even then, check the site name"
 lastVerified: 2026-12-24
-platforms: [ios]
+platforms: [android, ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
-  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms set to ios"
+  notes: "Re-review: .gov.sa rule no longer absolute (absher.sa added); site name ends at the first / ? or #, with a new example; sources added for lookalike names and for what https protects; platforms field added"
 ---
 
 ## Why it matters
@@ -86,8 +86,8 @@ A link is the address of a page on the internet. Its most important part is the 
 
 A scammer makes a site whose name is close to the real one: they change a letter, add a word, or change the end of the name. So:
 
-1. **Read the site name letter by letter,** especially its end.
-2. **Saudi government site names usually end in `.gov.sa`.** But some government platforms have other names, such as the Absher platform: `absher.sa`. If a message says it is from a government body and the site name in its link does not end in `.gov.sa`, do not open it from the message. Open the body's official app or type its site name yourself.
+1. **Read the site name letter by letter,** especially its end. If you see an odd sign in it, such as `@` or `\`, do not open the link.
+2. **Saudi government site names usually end in `.gov.sa`.** But some government platforms have other names, such as the Absher platform: `absher.sa`. If a message says it is from a Saudi government body and the site name in its link does not end in `.gov.sa`, do not open it from the message. Open that organization's official app or type its site name yourself.
 3. **`https` does not prove a site is real.** A link may start with `https`, which means the connection to the site is encrypted, so others cannot see what you send to it and what you get from it. But it does not mean the site's owner is honest: government sites use it, and scammers use it too, to make their site look trustworthy.
 4. **The safest choice is not to open a link from a message you did not expect.** Type the site name into the browser yourself, or open the organization's official app.
 
