@@ -20,7 +20,9 @@ const TLS_CHAIN_ERRORS = new Set(['UNABLE_TO_VERIFY_LEAF_SIGNATURE', 'UNABLE_TO_
 // Seen 2026-11-07: the same pages opened from Saudi Arabia but timed out from
 // GitHub Actions runners. A timeout on these domains is a warning, not an
 // error. A missing domain (DNS) or an HTTP error is still an error.
-const GULF_GOV = /\.gov\.(sa|ae|kw|qa|bh|om)$/;
+// absher.sa (Saudi Ministry of Interior) is a government platform outside
+// .gov.sa. Seen 2026-12-24: same behaviour.
+const GULF_GOV = /(\.gov\.(sa|ae|kw|qa|bh|om)|(^|\.)absher\.sa)$/;
 const TIMEOUTS = new Set(['timeout', 'ETIMEDOUT', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_HEADERS_TIMEOUT']);
 
 const lessons = await readLessons(root);
