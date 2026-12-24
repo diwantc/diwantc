@@ -10,62 +10,69 @@ summary: "Des signes simples pour repérer un SMS, un message WhatsApp ou un e-m
 objective: "Reconnaître les signes courants d'un SMS, d'un message WhatsApp ou d'un e-mail frauduleux."
 duration: 8
 prerequisites: []
-terms: ["arnaque", "hameçonnage (phishing)", "SMS", "lien"]
+terms: ["arnaque", "hameçonnage (phishing)", "SMS", "lien", "code secret (PIN)", "code de validation"]
 sources:
   - title: "'Commission' Calls for Reporting Fraudulent SMS Messages Through Number (330330)"
     publisher: "Commission des communications, de l'espace et de la technologie (CST), Arabie saoudite"
     url: "https://www.cst.gov.sa/en/media-center/news/CITC-invites-reporting-of-fraudulent-messages-via-SMS-through-the-number-(330330)"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Scam texts come from unknown numbers, pose as a local bank or a postal, commercial or investment body, announce a cash prize, ask to update your data, or ask you to pay fees for a parcel; do not reply"
   - title: "مؤسسة النقد العربي السعودي تحذر من التجاوب مع رسائل مشبوهة تستخدم اسمها بهدف الاحتيال"
     publisher: "Banque centrale saoudienne (SAMA)"
     url: "https://www.sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-622.aspx"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Scammers use an official body's name by call or text, claim money is waiting for you or ask you to update account details, and send you to numbers or links that are not the real body's; keep your data private"
   - title: "Top text scams of 2024"
     publisher: "Federal Trade Commission (FTC), États-Unis"
     url: "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2025/04/top-text-scams-2024"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Published 14 April 2025: fake package delivery problems were the most reported text scam of 2024; fake bank fraud alerts ask you to reply or call; don't click links or reply to unexpected texts; contact the company through a number or website you know is real"
   - title: "Phishing scams"
     publisher: "Scamwatch, National Anti-Scam Centre, Australie"
     url: "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Scammers impersonate banks and government bodies, disguise phone numbers and sender IDs, and bank scam texts can appear in the same thread as genuine messages; urgency; never share card details, passwords or one-time codes; use contact details you find yourself or the official app"
   - title: "Expecting a delivery during the holiday sales? Stop and think, don't click the link"
     publisher: "Scamwatch, National Anti-Scam Centre, Australie"
-    url: "https://www.scamwatch.gov.au/news-alerts/expecting-a-delivery-during-the-holiday-sales-stop-and-think-don%E2%80%99t-click-the-link"
+    url: "https://www.scamwatch.gov.au/about-us/news-and-alerts/expecting-a-delivery-during-the-holiday-sales-stop-and-think-don%E2%80%99t-click-the-link"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Published 21 December 2023: delivery scam texts say a parcel could not be delivered or details need updating; never click links in messages, even when you are expecting a parcel; check delivery status in the official app or website"
   - title: "How to spot a scam email, text message or call"
     publisher: "National Cyber Security Centre (NCSC), Royaume-Uni"
     url: "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Scammers pose as someone you trust and rush you; signs: authority, urgency or threats, emotion; ask whether you expected the message; well-written scams can fool experts; contact the organisation with details from its official website or your card, not from the message"
   - title: "À propos des messages suspects et des arnaques"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/2286952358121083/?locale=fr_FR"
     lang: fr
-    accessed: 2026-11-07
-    supports: "Signs: spelling mistakes, pressure to tap a link, requests for card or bank details or passwords, posing as someone you know, the lottery; a known contact's account could be compromised; do not tap or forward; confirm a contact's identity with a voice or video call"
-  - title: "Hameçonnage par message texte : Une introduction"
+    accessed: 2026-12-24
+    supports: "Signs: spelling mistakes, pressure to tap a link, requests for card or bank details or passwords, posing as someone you know, the lottery; a known contact's account could be compromised; do not tap or forward; confirm an unknown contact's identity with a voice or video call"
+  - title: "Scammers Use Fake Emergencies To Steal Your Money"
+    publisher: "Federal Trade Commission (FTC), États-Unis"
+    url: "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"
+    lang: en
+    accessed: 2026-12-24
+    supports: "If a call or message claims to be from a family member or friend, call that person on a phone number you know is right"
+  - title: "Hameçonnage par message texte : Une introduction"
     publisher: "Pensez cybersécurité, gouvernement du Canada"
     url: "https://www.pensezcybersecurite.gc.ca/fr/blogues/hameconnage-par-message-texte-une-introduction"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Smishing is phishing by text; spoofed numbers; scam texts pose as a bank, a delivery company or government services; a contest you did not enter; urgency such as account closure; real organisations never ask for passwords or PINs by text; do not tap links or reply"
-lastVerified: 2026-11-07
+lastVerified: 2026-12-24
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
+  notes: "Re-review: FTC source added for calling a friend back; signs counted the same way in the examples and quiz; verification code and PIN explained on first use; final Scamwatch URL"
 ---
 
 ## Pourquoi c'est important ?
@@ -76,18 +83,18 @@ Chaque jour, vous recevez des messages sur votre téléphone et par e-mail. Cert
 
 L'escroc se fait passer pour un organisme ou une personne de confiance, puis vous presse d'agir avant de réfléchir. Cette ruse s'appelle l'hameçonnage (phishing). Elle peut arriver par SMS, par message WhatsApp ou par e-mail.
 
-Un message frauduleux a six signes :
+Voici six signes courants d'un message frauduleux :
 
 1. **Vous ne l'attendiez pas :** il vient d'un numéro inconnu, ou parle d'un prix à un concours auquel vous n'avez pas participé.
 2. **Il prétend venir de quelqu'un de confiance :** une banque, un service public, un transporteur, ou une personne que vous connaissez.
 3. **Il vous presse ou vous fait peur :** « sous 24 heures », « votre compte va être suspendu ».
 4. **Il promet un prix ou une somme qui vous attend.**
-5. **Il demande vos données ou de l'argent :** mettre à jour vos informations, envoyer votre numéro de carte, votre code secret ou un code de validation, ou payer des frais.
+5. **Il demande vos données ou de l'argent :** payer des frais, mettre à jour vos informations, ou envoyer votre numéro de carte, son code secret (PIN) ou un code de validation, c'est-à-dire un code que vous recevez pour entrer dans votre compte.
 6. **Il contient un lien sur lequel cliquer, ou un numéro à appeler.** Un lien est un mot ou une adresse sur lequel vous appuyez pour ouvrir une page.
 
 Ne vous rassurez pas parce qu'un signe manque. Un escroc peut falsifier le numéro de l'expéditeur, et son message peut même apparaître parmi les vrais messages de votre banque. Il peut venir du compte piraté d'un ami, ou arriver alors que vous attendez vraiment un colis. Il peut contenir des fautes d'orthographe, mais certaines arnaques sont bien écrites.
 
-Les deux leçons suivantes expliquent pourquoi ne jamais donner un code de validation (le code que vous recevez pour entrer dans votre compte), et comment vérifier un lien avant de l'ouvrir.
+Les deux leçons suivantes expliquent pourquoi ne jamais donner un code de validation, et comment vérifier un lien avant de l'ouvrir.
 
 ## Étape par étape
 
@@ -99,7 +106,7 @@ Nous avons écrit ces messages comme exemples de types d'arnaques signalés par 
 >
 > Votre colis est arrivé, mais nous n'avons pas pu le livrer. Payez 12 riyals de frais de livraison sous 24 heures, sinon le colis sera renvoyé. Payez ici : (lien)
 
-**Les signes :** un numéro inconnu, un délai court et des frais à payer par un lien.
+**Les signes :** un numéro inconnu (1), il semble venir d'un transporteur (2), un délai court (3), des frais à payer (5) et un lien (6).
 
 ### Exemple 2 : « Mettez à jour vos informations » (SMS)
 
@@ -107,7 +114,7 @@ Nous avons écrit ces messages comme exemples de types d'arnaques signalés par 
 >
 > Cher client, nous avons bloqué votre carte temporairement. Pour la réactiver, mettez à jour vos informations avec le lien, ou appelez le numéro indiqué.
 
-**Les signes :** il prétend venir de votre banque, vous fait peur avec une carte bloquée et vous demande de mettre à jour vos informations par un lien ou un numéro du message.
+**Les signes :** un numéro inconnu (1), il semble venir de votre banque (2), il vous fait peur avec une carte bloquée (3), il vous demande de mettre à jour vos informations (5), et il contient un lien et un numéro (6).
 
 ### Exemple 3 : un prix à un concours auquel vous n'avez pas participé (WhatsApp)
 
@@ -115,13 +122,13 @@ Nous avons écrit ces messages comme exemples de types d'arnaques signalés par 
 >
 > Félicitations ! Votre numéro a gagné un prix de 50 000 riyals. L'offre se termine aujourd'hui. Pour le recevoir, envoyez votre nom complet et votre numéro de carte bancaire.
 
-**Les signes :** un prix à un concours auquel vous n'avez pas participé, un délai court et une demande de données bancaires.
+**Les signes :** un numéro inconnu et un concours auquel vous n'avez pas participé (1), un délai court (3), la promesse d'un prix (4) et une demande de données bancaires (5).
 
 ### Que faire en cas de doute ?
 
 1. Ne cliquez sur aucun lien du message, n'y répondez pas et n'appelez pas le numéro qu'il indique.
 2. Vérifiez par vous-même : ouvrez l'application officielle de l'organisme, ou appelez le numéro indiqué sur son site officiel ou sur votre carte.
-3. Si le message prétend venir d'une personne que vous connaissez, appelez-la en appel vocal ou vidéo, sur le numéro que vous aviez déjà enregistré.
+3. Si le message prétend venir d'une personne que vous connaissez, appelez-la par téléphone, au numéro que vous aviez déjà enregistré.
 4. Ne donnez jamais votre code secret ni un code de validation, même à quelqu'un qui dit être de la banque. Et ne donnez pas vos données avant d'avoir vérifié à qui vous avez affaire.
 
 ## À vous de jouer
@@ -132,12 +139,12 @@ Un signe ne veut pas toujours dire que c'est une arnaque, mais c'est une raison 
 
 ## Testez-vous
 
-**1. Vous recevez ce message d'un numéro inconnu : « Votre compte a été suspendu. Mettez à jour vos informations dans l'heure avec le lien. » Quels sont les signes ?**
+**1. Vous recevez ce message d'un numéro inconnu : « Cher client de la banque, votre compte a été suspendu. Mettez à jour vos informations dans l'heure avec le lien. » Quels sont les signes ?**
 
 <details>
 <summary>Afficher la réponse</summary>
 
-Quatre signes : un numéro inconnu (1), une menace avec un délai court (3), une demande de mise à jour de vos informations (5) et un lien (6).
+Cinq signes : un numéro inconnu (1), il semble venir d'une banque (2), une menace avec un délai court (3), une demande de mise à jour de vos informations (5) et un lien (6).
 
 </details>
 
