@@ -16,57 +16,64 @@ sources:
     publisher: "Autorité nationale de cybersécurité (NCA), Arabie saoudite"
     url: "https://cdn.nca.gov.sa/api/files/public/upload/b5434eff-8401-455a-ae0e-d63463155c64_Booklet_2024_October-.pdf"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Booklet from October 2024 (per its file name and metadata), p. 5: do not share the one-time code (OTP), it is yours alone; sharing it can lead to financial loss, exposed data, a hacked account and identity theft"
   - title: "البنك المركزي السعودي يتخذ عدداً من الإجراءات الاحترازية المؤقتة لحماية عملاء البنوك من الاحتيال المالي"
     publisher: "Banque centrale saoudienne (SAMA)"
     url: "https://www.sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-752.aspx"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Scammers convince people they are an official body, a company or a trusted person to get login details and verification codes, then make fraudulent transactions; never share PINs or verification codes with anyone"
   - title: "What's a verification code and why would someone ask me for it?"
     publisher: "Federal Trade Commission (FTC), États-Unis"
     url: "https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Published 7 March 2024: a verification code is sent by text or email when you log in; password and code work together; scammers pose as someone you trust, may know things about you, and claim a problem with your account; with the code they can move your money; never give it to anyone; anyone who asks for it is a scammer; hang up and contact your bank through a number you trust, e.g. on your statement or in its app, not the number the caller gave you"
   - title: "Phishing scams"
     publisher: "Scamwatch, National Anti-Scam Centre, Australie"
     url: "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Never share passwords or one-time codes with anyone who contacts you unexpectedly, even if they claim to be from your bank; scammers can make calls and texts look like they come from your bank; contact people using details you find yourself"
+  - title: "Scammers Use Fake Emergencies To Steal Your Money"
+    publisher: "Federal Trade Commission (FTC), États-Unis"
+    url: "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"
+    lang: en
+    accessed: 2026-12-24
+    supports: "If a call or message claims to be from a family member or friend, call that person on a phone number you know is right"
   - title: "Comment récupérer un compte compromis"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/1131652977717250/?locale=fr_FR"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Never share the 6-digit registration code with anyone, not even friends or family; whoever takes over the account may impersonate you in chats and groups (that the code lets someone register your number elsewhere is inferred from the recovery steps); re-registering with the code logs out every other device; you may be asked for the two-step verification PIN"
   - title: "À propos de la vérification en deux étapes"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/1278661612895630/?locale=fr_FR"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Two-step verification is optional extra security that protects the account from unauthorized access with two different methods, such as an SMS plus a password"
-  - title: "Comment gérer les paramètres de vérification en deux étapes"
+  - title: "Comment gérer vos paramètres de vérification en deux étapes"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/1920866721452534/?locale=fr_FR"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Steps (Android and iOS tabs): ⋮ > Settings > Account > Two-step verification (Android) or You > Account > Two-step verification (iPhone); turn on; create a strong password and confirm it; enter an email address you can access or skip; trust this device or skip; WhatsApp is replacing the 6-digit PIN with a password"
   - title: "Mot de passe oublié"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/2183055648554771/?locale=fr_FR"
     lang: fr
-    accessed: 2026-11-07
-    supports: "If you forget the password you can verify another way (email, SMS or voice call); if you cannot, you can reset the account after a few days, which cannot be undone and can delete messages; while signed in you can create a new password without the old one; a password needs at least 8 characters with at least one letter and one number"
-lastVerified: 2026-11-07
+    accessed: 2026-12-24
+    supports: "If you forget the password you can verify another way (email, SMS or voice call); if you cannot, the option to reset the account unlocks after seven days and cannot be undone: it deletes the messages received since the last login, or, if the last login was more than 30 days ago, the messages and the profile; while signed in you can create a new password without the old one; a password needs at least 8 characters with at least one letter and one number; path to change it: your profile (Android) or You (iPhone) > Account > Password > Change password"
+lastVerified: 2026-12-24
 platforms: [android, ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
+  notes: "Re-review: absolute claim about knowing one factor removed; WhatsApp account reset risk stated in full; path to change the password added; FTC source added for calling a friend back; WhatsApp page titles updated"
 ---
 
 ## Pourquoi c'est important ?
@@ -75,9 +82,9 @@ Quelqu'un vous appelle et dit être de votre banque : « Il y a un problème s
 
 ## L'idée
 
-Un code de validation est un nombre que vous recevez par SMS ou par e-mail quand vous vous connectez à votre compte. On l'appelle aussi code à usage unique (OTP). Votre mot de passe et le code fonctionnent ensemble : quelqu'un qui ne connaît que l'un des deux ne peut pas entrer.
+Un code de validation est un nombre que vous recevez par SMS ou par e-mail quand vous vous connectez à votre compte. On l'appelle aussi code à usage unique (OTP). Votre mot de passe et le code fonctionnent ensemble : il est donc difficile d'entrer pour quelqu'un qui ne connaît que votre mot de passe.
 
-L'escroc connaît peut-être déjà votre mot de passe ou certaines de vos informations : il ne lui manque que le code. C'est pourquoi il essaie de vous le faire lire. Celui qui obtient votre code peut entrer dans votre compte, prendre votre argent ou vos données, et se faire passer pour vous.
+L'escroc connaît peut-être déjà certaines de vos informations, et peut-être aussi votre mot de passe : il ne lui manque alors que le code. C'est pourquoi il essaie de vous le faire lire. Celui qui obtient votre code peut entrer dans votre compte, prendre votre argent ou vos données, et se faire passer pour vous.
 
 La règle est simple : **le code est pour vous seul.** Quiconque vous le demande est un escroc, même s'il dit être de la banque ou d'un organisme officiel, et même si la demande vient du numéro d'un ami ou d'un proche.
 
@@ -108,7 +115,7 @@ La vérification en deux étapes protège votre compte par deux éléments à la
 1. Ouvrez WhatsApp, appuyez sur Vous, puis sur Compte > Vérification en deux étapes.
 2. Suivez les étapes 2 à 5 comme sur Android.
 
-Si vous oubliez le mot de passe au moment de vous connecter, vous pouvez vous vérifier autrement, par exemple avec un code reçu par e-mail ou par SMS. Sinon, vous devrez peut-être attendre quelques jours pour réinitialiser votre compte, et certains de vos messages pourront être supprimés.
+Si vous oubliez le mot de passe au moment de vous connecter, vous pouvez vous vérifier autrement, par exemple avec un code reçu par e-mail ou par SMS. Si vous n'y arrivez pas, WhatsApp vous permet de réinitialiser votre compte au bout de 7 jours. Mais cette étape est irréversible, et elle supprime les messages reçus depuis votre dernière connexion. Si votre dernière connexion date de plus de 30 jours, elle supprime vos messages et votre profil.
 
 WhatsApp remplace le code PIN, un nombre secret de 6 chiffres, par un mot de passe. Si vous voyez « code PIN » au lieu de « mot de passe », suivez ce qui s'affiche sur votre écran.
 
@@ -116,7 +123,7 @@ WhatsApp remplace le code PIN, un nombre secret de 6 chiffres, par un mot de pa
 
 ## À vous de jouer
 
-Ouvrez WhatsApp maintenant et activez la vérification en deux étapes avec les étapes ci-dessus. Si elle est déjà activée et que vous ne vous souvenez plus du mot de passe, créez-en un nouveau tant que vous êtes connecté : l'ancien n'est pas nécessaire.
+Ouvrez WhatsApp maintenant et activez la vérification en deux étapes avec les étapes ci-dessus. Si elle est déjà activée et que vous ne vous souvenez plus du mot de passe, créez-en un nouveau tant que vous êtes connecté : l'ancien n'est pas nécessaire. Appuyez sur votre profil sur Android, ou sur Vous sur iPhone, puis sur Compte > Mot de passe > Changer le mot de passe.
 
 ## Testez-vous
 
@@ -134,7 +141,7 @@ Je raccroche sans donner le code. Puis j'appelle moi-même la banque à un numé
 <details>
 <summary>Afficher la réponse</summary>
 
-Parce que celui qui obtient ce code peut prendre mon compte. Et ce n'est peut-être pas mon ami qui écrit : quelqu'un a peut-être pris son compte. WhatsApp conseille lui-même de ne donner ce code à personne, pas même à sa famille ou à ses amis.
+Parce que celui qui obtient ce code peut prendre mon compte. Et ce n'est peut-être pas mon ami qui écrit : quelqu'un a peut-être pris son compte. WhatsApp conseille lui-même de ne donner ce code à personne, pas même à ma famille ou à mes amis.
 
 </details>
 

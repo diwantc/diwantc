@@ -16,57 +16,64 @@ sources:
     publisher: "الهيئة الوطنية للأمن السيبراني (NCA)، السعودية"
     url: "https://cdn.nca.gov.sa/api/files/public/upload/b5434eff-8401-455a-ae0e-d63463155c64_Booklet_2024_October-.pdf"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Booklet from October 2024 (per its file name and metadata), p. 5: do not share the one-time code (OTP), it is yours alone; sharing it can lead to financial loss, exposed data, a hacked account and identity theft"
   - title: "البنك المركزي السعودي يتخذ عدداً من الإجراءات الاحترازية المؤقتة لحماية عملاء البنوك من الاحتيال المالي"
     publisher: "البنك المركزي السعودي (ساما)"
     url: "https://www.sama.gov.sa/ar-sa/MediaCenter/News/Pages/news-752.aspx"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Scammers convince people they are an official body, a company or a trusted person to get login details and verification codes, then make fraudulent transactions; never share PINs or verification codes with anyone"
   - title: "What's a verification code and why would someone ask me for it?"
     publisher: "لجنة التجارة الفيدرالية (FTC)، الولايات المتحدة"
     url: "https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Published 7 March 2024: a verification code is sent by text or email when you log in; password and code work together; scammers pose as someone you trust, may know things about you, and claim a problem with your account; with the code they can move your money; never give it to anyone; anyone who asks for it is a scammer; hang up and contact your bank through a number you trust, e.g. on your statement or in its app, not the number the caller gave you"
   - title: "Phishing scams"
     publisher: "Scamwatch، المركز الوطني لمكافحة الاحتيال، أستراليا"
     url: "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
     lang: en
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Never share passwords or one-time codes with anyone who contacts you unexpectedly, even if they claim to be from your bank; scammers can make calls and texts look like they come from your bank; contact people using details you find yourself"
-  - title: "كيفية استرداد حساب تعرض للاختراق"
+  - title: "Scammers Use Fake Emergencies To Steal Your Money"
+    publisher: "لجنة التجارة الفيدرالية (FTC)، الولايات المتحدة"
+    url: "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"
+    lang: en
+    accessed: 2026-12-24
+    supports: "If a call or message claims to be from a family member or friend, call that person on a phone number you know is right"
+  - title: "كيفية استرداد حساب مخترق"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/1131652977717250/?locale=ar"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Never share the 6-digit registration code with anyone, not even friends or family; whoever takes over the account may impersonate you in chats and groups (that the code lets someone register your number elsewhere is inferred from the recovery steps); re-registering with the code logs out every other device; you may be asked for the two-step verification PIN"
   - title: "حول ميزة التحقق بخطوتين"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/1278661612895630/?locale=ar"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Two-step verification is optional extra security that protects the account from unauthorized access with two different methods, such as an SMS plus a password"
-  - title: "كيفية إدارة إعدادات التحقق بخطوتين"
+  - title: "كيفية إدارة الإعدادات الخاصة بعملية التحقق بخطوتين"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/1920866721452534/?locale=ar"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Steps (Android and iOS tabs): ⋮ > Settings > Account > Two-step verification (Android) or You > Account > Two-step verification (iPhone); turn on; create a strong password and confirm it; enter an email address you can access or skip; trust this device or skip; WhatsApp is replacing the 6-digit PIN with a password"
   - title: "تعذّر تذكر كلمة السر"
     publisher: "WhatsApp"
     url: "https://faq.whatsapp.com/2183055648554771/?locale=ar"
     lang: ar
-    accessed: 2026-11-07
-    supports: "If you forget the password you can verify another way (email, SMS or voice call); if you cannot, you can reset the account after a few days, which cannot be undone and can delete messages; while signed in you can create a new password without the old one; a password needs at least 8 characters with at least one letter and one number"
-lastVerified: 2026-11-07
+    accessed: 2026-12-24
+    supports: "If you forget the password you can verify another way (email, SMS or voice call); if you cannot, the option to reset the account unlocks after seven days and cannot be undone: it deletes the messages received since the last login, or, if the last login was more than 30 days ago, the messages and the profile; while signed in you can create a new password without the old one; a password needs at least 8 characters with at least one letter and one number; path to change it: your profile (Android) or You (iPhone) > Account > Password > Change password"
+lastVerified: 2026-12-24
 platforms: [android, ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
+  notes: "Re-review: absolute claim about knowing one factor removed; WhatsApp account reset risk stated in full; path to change the password added; FTC source added for calling a friend back; WhatsApp page titles updated"
 ---
 
 ## لماذا يهمك هذا؟
@@ -75,9 +82,9 @@ review:
 
 ## الفكرة
 
-رمز التحقق (Verification code) رقم يصلك في رسالة نصية أو بريد إلكتروني عندما تدخل إلى حسابك، ويُسمى أيضاً رمز الوصول المؤقت (OTP). كلمة المرور والرمز يعملان معاً، فمن يعرف واحداً منهما فقط لا يستطيع الدخول.
+رمز التحقق (Verification code) رقم يصلك في رسالة نصية أو بريد إلكتروني عندما تدخل إلى حسابك، ويُسمى أيضاً رمز الوصول المؤقت (OTP). كلمة المرور والرمز يعملان معاً، فيصعب على من يعرف كلمة المرور وحدها أن يدخل.
 
-وقد يكون المحتال عرف كلمة مرورك أو بعض بياناتك، فلا ينقصه إلا الرمز. لذلك يحاول أن يجعلك تقرأه له. ومن يحصل على رمزك قد يدخل حسابك، ويأخذ مالك أو بياناتك، وينتحل شخصيتك.
+وقد يعرف المحتال بعض بياناتك، وقد يعرف كلمة مرورك أيضاً، فلا ينقصه إلا الرمز. لذلك يحاول أن يجعلك تقرأه له. ومن يحصل على رمزك قد يدخل حسابك، ويأخذ مالك أو بياناتك، وينتحل شخصيتك.
 
 القاعدة بسيطة: **الرمز لك وحدك.** من يطلبه منك محتال، حتى لو قال إنه من البنك أو جهة رسمية، وحتى لو جاءك الطلب من رقم صديق أو قريب.
 
@@ -95,7 +102,7 @@ review:
 
 التحقق بخطوتين (Two-step verification) يحمي حسابك بطريقتين معاً: الرمز الذي يصلك، وكلمة سر تختارها أنت. فيصعب على من أخذ رمزك أن يسجّل رقمك على جوال آخر. لكنه حماية إضافية، فلا تعطِ الرمز لأحد حتى بعد تفعيله.
 
-وكلمة السر هنا هي كلمة المرور نفسها، وهكذا يسميها واتساب.
+و«كلمة السر» اسم آخر لكلمة المرور، وهو الاسم الذي يستخدمه واتساب.
 
 **أندرويد:**
 
@@ -110,7 +117,7 @@ review:
 1. افتح واتساب، واضغط على «أنت»، ثم «الحساب» > «التحقق بخطوتين».
 2. أكمل الخطوات من 2 إلى 5 كما في أندرويد.
 
-إذا نسيت كلمة السر عند الدخول، يمكنك أن تتحقق بطريقة أخرى، مثل رمز يصلك على بريدك أو في رسالة نصية. وإن لم تستطع، فقد تنتظر بضعة أيام لتعيد تعيين حسابك، وقد تُحذف بعض رسائلك.
+إذا نسيت كلمة السر عند الدخول، يمكنك أن تتحقق بطريقة أخرى، مثل رمز يصلك على بريدك أو في رسالة نصية. وإن لم تستطع، يتيح لك واتساب بعد 7 أيام أن تعيد تعيين حسابك. لكن هذه الخطوة لا يمكن التراجع عنها، وتحذف الرسائل التي وصلتك منذ آخر مرة سجّلت فيها الدخول. وإذا مرّ على آخر دخول أكثر من 30 يوماً، فإنها تحذف رسائلك وملفك الشخصي.
 
 يستبدل واتساب رقم التعريف الشخصي (PIN)، وهو رقم سري من 6 أرقام، بكلمة سر. فإذا ظهر لك «رقم التعريف الشخصي» بدل «كلمة السر»، فاتبع ما يظهر على شاشتك.
 
@@ -118,7 +125,7 @@ review:
 
 ## جرّب بنفسك
 
-افتح واتساب الآن، وفعّل التحقق بخطوتين بالخطوات السابقة. وإذا وجدته مفعّلاً ولم تتذكر كلمة السر، فأنشئ كلمة سر جديدة وأنت داخل حسابك، فلا تحتاج إلى القديمة.
+افتح واتساب الآن، وفعّل التحقق بخطوتين بالخطوات السابقة. وإذا وجدته مفعّلاً ولم تتذكر كلمة السر، فأنشئ كلمة سر جديدة وأنت داخل حسابك، فلا تحتاج إلى القديمة. اضغط على ملفك الشخصي في أندرويد، أو على «أنت» في آيفون، ثم «الحساب» > «كلمة السر» > «تغيير كلمة السر».
 
 ## اختبر نفسك
 
