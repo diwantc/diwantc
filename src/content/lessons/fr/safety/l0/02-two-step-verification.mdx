@@ -12,54 +12,61 @@ duration: 8
 prerequisites: []
 terms: ["validation en deux étapes", "code de validation", "codes de secours"]
 sources:
-  - title: "Turn on 2-step verification (2SV)"
+  - title: "Setting up 2-Step Verification (2SV)"
     publisher: "National Cyber Security Centre (NCSC), Royaume-Uni"
-    url: "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email"
+    url: "https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv"
     lang: en
-    accessed: 2026-11-07
-    supports: "Strong passwords can still be stolen (e.g. data breach); second step usually asked only on unusual sign-ins such as a new device; email and banking among the most important accounts; found in security settings"
+    accessed: 2026-12-24
+    supports: "Passwords can be stolen by criminals; with 2SV a stolen password is not enough; second step usually asked only when it matters, such as signing in on a new device; set it up on important accounts, email included; services such as banking and email; also known as 2FA and MFA; found in security settings; backup codes work once and help if you lose your phone"
+  - title: "Top tips for staying secure online: Protect your accounts"
+    publisher: "National Cyber Security Centre (NCSC), Royaume-Uni"
+    url: "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts"
+    lang: en
+    accessed: 2026-12-24
+    supports: "Turn on 2SV even when the password is strong: it makes it much harder to get into the account for someone who knows the password; start with email, the most important account"
   - title: "من فعّل سلم — أدوات الحماية"
     publisher: "Autorité nationale de cybersécurité (NCA), Arabie saoudite"
     url: "https://cdn.nca.gov.sa/api/files/public/upload/b5434eff-8401-455a-ae0e-d63463155c64_Booklet_2024_October-.pdf"
     lang: ar
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Two-step verification = password (first step) + one-time code (second step); never share the one-time code (pp. 5 and 7)"
   - title: "Activer la validation en deux étapes"
     publisher: "Google"
     url: "https://support.google.com/accounts/answer/185839?hl=fr&co=GENIE.Platform%3DAndroid"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Steps to turn on 2-Step Verification; 6-digit text codes; Google prompts (Yes only if it is you); extra layer if the password is stolen"
   - title: "Se connecter à l'aide de codes de secours"
     publisher: "Google"
     url: "https://support.google.com/accounts/answer/1187538?hl=fr"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "10 backup codes of 8 digits, each used once; for a lost phone; keep with important papers such as a passport; do not share them; Google asks for them only at sign-in"
   - title: "Identification à deux facteurs pour le compte Apple"
     publisher: "Apple"
     url: "https://support.apple.com/fr-fr/102660"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Steps to turn on two-factor authentication on iPhone; 6-digit code on trusted devices or phone number; default for most accounts; code needed on a new device"
   - title: "Pourquoi et comment bien gérer ses mots de passe ?"
     publisher: "Cybermalveillance.gouv.fr, France"
     url: "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/mots-de-passe"
     lang: fr
-    accessed: 2026-11-07
+    accessed: 2026-12-24
     supports: "Name «double authentification»; turn it on whenever possible (practice 8)"
-lastVerified: 2026-11-07
+lastVerified: 2026-12-24
 platforms: [android, ios]
 ai:
   assisted: true
   model: "claude-opus-5-5"
 review:
   status: in-review
+  notes: "Re-review: NCSC source replaced after the site was reorganized; opening example reworded; 2FA/MFA names in all languages; French backup-codes button label"
 ---
 
 ## Pourquoi c'est important ?
 
-Même un mot de passe robuste peut être volé sans que ce soit votre faute, par exemple quand une entreprise qui détient vos données est piratée. La validation en deux étapes ajoute un second verrou à votre compte : un mot de passe seul ne suffit plus pour y entrer. Dans cette leçon, vous l'activez pour votre compte Google ou Apple.
+Un escroc peut voler votre mot de passe, même robuste, puis essayer d'entrer dans votre compte avec. La validation en deux étapes ajoute un second verrou à votre compte : un mot de passe seul ne suffit plus pour y entrer. Dans cette leçon, vous l'activez pour votre compte Google ou Apple.
 
 ## L'idée
 
@@ -72,7 +79,7 @@ Ainsi, si un escroc connaît votre mot de passe, il reste un second verrou qui a
 
 En général, la deuxième étape n'est pas demandée à chaque fois, mais par exemple quand vous vous connectez depuis un nouvel appareil.
 
-Cette fonction porte plusieurs noms : Google parle de « validation en deux étapes », Apple d'« identification à deux facteurs », et Cybermalveillance.gouv.fr de « double authentification ». Elle se trouve en général dans les paramètres de sécurité du compte.
+Cette fonction porte plusieurs noms : Google parle de « validation en deux étapes », Apple d'« identification à deux facteurs », et Cybermalveillance.gouv.fr de « double authentification ». Vous la verrez aussi sous les sigles 2FA ou MFA. Elle se trouve en général dans les paramètres de sécurité du compte.
 
 ## Étape par étape
 
@@ -84,7 +91,7 @@ Voici les étapes pour un compte Google et un compte Apple, telles que les décr
 2. Appuyez sur **Sécurité et connexion**.
 3. Sous « Comment vous connecter à Google », appuyez sur **Validation en deux étapes**, puis activez-la.
 4. Suivez les instructions à l'écran.
-5. **Enregistrez vos codes de secours.** Sur la même page « Validation en deux étapes », choisissez **Codes de secours**, puis **Obtenir des codes de secours**. Vous obtenez 10 codes de 8 chiffres, chacun utilisable une seule fois. Ils vous servent si vous perdez votre téléphone. Imprimez-les et rangez-les avec vos documents importants, par exemple votre passeport.
+5. **Enregistrez vos codes de secours.** Sur la même page « Validation en deux étapes », choisissez **Codes de secours**, puis **Générez des codes de secours**. Vous obtenez 10 codes de 8 chiffres, chacun utilisable une seule fois. Ils vous servent si vous perdez votre téléphone. Imprimez-les et rangez-les avec vos documents importants, par exemple votre passeport.
 
 ### Compte Apple (iPhone)
 
@@ -121,7 +128,7 @@ Non. Il lui faut aussi la deuxième étape, qui arrive en général sur votre pr
 <details>
 <summary>Afficher la réponse</summary>
 
-Avec l'un des codes de secours que vous avez gardés. Chaque code ne fonctionne qu'une seule fois.
+Si vous avez gardé vos codes de secours, connectez-vous avec l'un d'eux. Chaque code ne fonctionne qu'une seule fois.
 
 </details>
 
